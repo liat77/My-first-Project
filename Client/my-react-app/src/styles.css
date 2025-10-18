@@ -1,0 +1,8 @@
+/* אנימציות עדינות */
+.hover-pop { transition: transform .2s; }
+.hover-pop:hover { transform: scale(1.02); }
+.card-hover { transition: transform .2s, box-shadow .2s; }
+.card-hover:hover { transform: translateY(-3px); box-shadow: 0 10px 24px rgba(0,0,0,.12); }
+
+html, body, #root { height: 100%; }
+body { margin: 0; font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif; }

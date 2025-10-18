@@ -1,0 +1,72 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: #ffffff;
+  background-color: #4fc3f7; /* רקע תכלת */
+  
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  font-weight: 500;
+  color: #ffffff; /* קישורים לבנים */
+  text-decoration: inherit;
+}
+a:hover {
+  color: #ccefff; /* הובר בהיר */
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+}
+
+button {
+  border-radius: 8px;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: #ffffff; /* רקע כפתורים לבן */
+  color: #4fc3f7; /* טקסט תכלת */
+  border: 1px solid #ffffff; /* גבול לבן */
+  cursor: pointer;
+  transition: border-color 0.25s, color 0.25s;
+}
+button:hover {
+  border-color: #ccefff;
+  color: #ccefff;
+}
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color: #ffffff;
+    background-color: #4fc3f7;
+  }
+  a:hover {
+    color: #ccefff;
+  }
+  button {
+    background-color: #ffffff;
+    color: #4fc3f7;
+    border: 1px solid #ffffff;
+  }
+}
